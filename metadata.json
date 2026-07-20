@@ -1,0 +1,6 @@
+{
+  "name": "VeriDate",
+  "description": "A highly-secure dating application where user profiles undergo premium automated selfie, ID, and bio verifications to guarantee real-human authenticity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
